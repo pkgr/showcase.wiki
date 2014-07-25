@@ -3,7 +3,7 @@ Discourse requires to have a db setup and **migrated** before being able to prec
 Therefore, the only way to package is to precompile assets locally, before pushing:
 
 ```
-sudo apt-get install postgresql postgresql-contrib redis-server -y
+sudo apt-get install postgresql postgresql-contrib redis-server imagemagick -y
 createuser discourse -d -s -P # enter 'discourse' as password
 createdb -O discourse discourse
 DATABASE_URL=postgres://discourse:discourse@127.0.0.1/discourse RAILS_ENV=production bundle exec rake db:migrate
